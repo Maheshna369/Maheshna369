@@ -1,63 +1,163 @@
-# 👋 Hi, I’m Mahesh Nayak
 
-[![Open for Freelance Work](https://img.shields.io/badge/💼%20Open%20for%20Freelance%20Work-brightgreen?style=flat-square)](mailto:maheshnayak9639@gmail.com)
-[![Portfolio](https://img.shields.io/badge/🌍%20Portfolio-Visit-blue?style=flat-square)](https://maheshnayak.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat-square\&logo=linkedin)](https://www.linkedin.com/in/mahesh-nayak-53b653249/)
-[![X (Twitter)](https://img.shields.io/badge/Twitter-Follow-black?style=flat-square\&logo=x)](https://x.com/maheshna_369)
-[![Visitors](https://komarev.com/ghpvc/?username=maheshnayak\&label=Profile%20Views\&color=blue\&style=flat-square)]()
+<div align="center">
 
----
+# Mahesh Kumar Nayak
 
-**Full-Stack Developer | Next.js | Node.js | MongoDB | Freelancer**
+### Full-Stack Developer • AI Solutions Developer
 
-🚀 I build **fast, scalable, and production-ready** web apps with clean architecture and modern UI.
-💡 Passionate about **AI, automation, and real-world problem-solving.**
-💼 Currently open to **freelance projects, collaborations, and tech opportunities.**
+**Building digital experiences that turn ideas into products, visitors into customers, and manual workflows into intelligent systems.**
 
----
+[![Explore Portfolio](https://img.shields.io/badge/Explore_Portfolio-18181B?style=for-the-badge&logo=googlechrome&logoColor=white)](https://maheshnayak.me)
+[![Hire Me](https://img.shields.io/badge/Hire_Me-2563EB?style=for-the-badge&logoColor=white)](https://maheshnayak.me/#contact)
 
-### 🧠 About Me
+`Available for Freelance Projects` · `Remote Collaboration` · `Worldwide`
 
-I’m a developer obsessed with building systems that *scale and perform*.
-Right now, I’m working on **AI-integrated apps** and **real-time chat systems** that push the boundaries of what the web can do.
-If you’re building something that matters — I can help you make it faster, smarter, and cleaner.
+</div>
 
 ---
 
-### 🛠 Tech Stack
+## About Me
 
-**Frontend:** Next.js, React, Tailwind CSS
-**Backend:** Node.js, Express.js, Socket.IO
-**Database:** MongoDB, Firebase
-**Other:** JWT, REST APIs, Docker, Git, Figma, TypeScript (learning)
+I'm a Full-Stack Developer and AI Solutions Developer focused on building modern, scalable and business-driven digital products.
 
----
+Through **[MaphyAI](https://maheshnayak.me)**, I help businesses, startups and entrepreneurs transform their ideas into functional digital solutions.
 
-### 🌱 Currently Building
+My approach combines software engineering, artificial intelligence and analytical problem-solving to build products that deliver meaningful business value.
 
-* 🚀 Freelance projects using **MERN + Next.js**
-* 🤖 AI chat app: **MAIPHY** (real-time, multi-language, cross-device)
+I don't just write code — I build solutions around your business objectives.
 
 ---
 
-### 📊 GitHub Analytics
+## What I Can Build for You
 
-![Mahesh's GitHub Stats](https://github-readme-stats.vercel.app/api?username=maheshnayak\&show_icons=true\&theme=tokyonight\&hide_border=true\&count_private=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=maheshnayak\&layout=compact\&theme=tokyonight\&hide_border=true)
-
----
-
-### 🌐 Connect With Me
-
-[🌍 Portfolio](https://maheshnayak.vercel.app/) • [💼 LinkedIn](https://www.linkedin.com/in/mahesh-nayak-53b653249/) • [🐦 X (Twitter)](https://x.com/maheshna_369)
-[📧 Email](mailto:maheshnayak9639@gmail.com) • [📸 Instagram](https://www.instagram.com/growthwithmaphy/) • [📘 Facebook](https://www.facebook.com/maheshna369)
-
----
-
-### ⚡ Philosophy
-
-> “Build systems, not habits. Create leverage, not limitations.”
+| Services | Business Value |
+| :--- | :--- |
+| **Website Design & Development** | Modern, responsive and conversion-focused websites |
+| **Full-Stack Web Applications** | Custom applications tailored to business requirements |
+| **Landing Pages** | High-impact pages designed to generate leads |
+| **AI Chatbots & Integration** | Intelligent customer interactions and automated support |
+| **Business Automation** | Streamlined workflows and reduced repetitive tasks |
+| **SaaS & MVP Development** | Transform business ideas into functional digital products |
+| **API Integration** | Seamless communication between applications and services |
 
 ---
 
-⭐ **If you like my work, give a star — it helps more than you think!**
+## Featured Project
+
+<div align="center">
+
+# MaphyAI
+
+**Web Development. Artificial Intelligence. Business Solutions.**
+
+[![Live Website](https://img.shields.io/badge/Visit_Live_Website-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://maheshnayak.me)
+
+</div>
+
+MaphyAI is my live platform focused on delivering AI-enabled web development and custom digital solutions for businesses.
+
+### Key Features
+
+- Modern, responsive user interface
+- Full-stack application architecture
+- AI-powered conversational interface
+- Real-time AI response streaming
+- User authentication and authorization
+- Backend API integration
+- Project enquiry and service request system
+- Business-focused digital experience
+
+**Technology:** Next.js, React, TypeScript, Node.js, Express.js, REST APIs and AI Integration.
+
+[Explore MaphyAI →](https://maheshnayak.me)
+
+---
+
+## Technology Stack
+
+### Frontend Development
+
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css&logoColor=white)
+
+### Backend Development
+
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
+![REST APIs](https://img.shields.io/badge/REST_APIs-475569?style=for-the-badge)
+![Authentication](https://img.shields.io/badge/Authentication-2563EB?style=for-the-badge)
+
+### Artificial Intelligence
+
+![LLM Integration](https://img.shields.io/badge/LLM_Integration-000000?style=for-the-badge)
+![AI Chatbots](https://img.shields.io/badge/AI_Chatbots-2563EB?style=for-the-badge)
+![AI Streaming](https://img.shields.io/badge/AI_Streaming-475569?style=for-the-badge)
+![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-18181B?style=for-the-badge)
+
+### Development & Deployment
+
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge)
+
+---
+
+## My Development Philosophy
+
+- **Business First** — Technology should solve real business problems.
+- **User Experience** — Every interaction should be intuitive and purposeful.
+- **Performance** — Build efficient, responsive and optimized applications.
+- **Scalability** — Design solutions with future growth in mind.
+- **Maintainability** — Write structured, understandable and reusable code.
+- **Innovation** — Leverage modern technologies and artificial intelligence where they add real value.
+
+---
+
+## How I Work
+
+| Stage | Process |
+| :--- | :--- |
+| **01 — Discovery** | Understand your business, objectives and requirements |
+| **02 — Planning** | Define the scope, architecture and development strategy |
+| **03 — Development** | Transform requirements into a functional product |
+| **04 — Testing** | Evaluate functionality, usability and performance |
+| **05 — Deployment** | Launch the product for real-world use |
+
+---
+
+## Academic Background
+
+**Master of Science in Operational Research**  
+University of Delhi, India
+
+My background in Operational Research complements my technical expertise through mathematical modelling, optimization, analytical thinking and strategic decision-making.
+
+---
+
+<div align="center">
+
+## Let's Build Something Together
+
+Looking for a developer to bring your idea to life?
+
+Whether you're launching a startup, growing your business, building a web application or integrating AI into your existing systems, let's discuss how I can help.
+
+**Your Idea + My Technical Expertise = A Digital Solution**
+
+[![Start a Project](https://img.shields.io/badge/Start_a_Project-2563EB?style=for-the-badge&logoColor=white)](https://maheshnayak.me/#contact)
+[![Visit My Website](https://img.shields.io/badge/Visit_My_Website-18181B?style=for-the-badge&logo=googlechrome&logoColor=white)](https://maheshnayak.me)
+
+**Open to freelance projects, business collaborations and long-term partnerships.**
+
+---
+
+*Turning complexity into simplicity. Ideas into execution.*
+
+**MaphyAI | Technology with Purpose**
+
+</div>
